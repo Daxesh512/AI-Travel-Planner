@@ -450,7 +450,7 @@ npm install -g expo-cli
 
 #### 2️⃣ **Clone the Repository**
 ```bash
-git clone [https://github.com/mayur2410-tech/Ai-Travel-Planner-App.git]
+git clone (https://github.com/Daxesh512/AI-Travel-Planner.git)
 cd Ai-Travel-Planner-App/my-app
 ```
 
